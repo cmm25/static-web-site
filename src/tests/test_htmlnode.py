@@ -1,6 +1,6 @@
 
 import unittest
-from htmlnode import *
+from src.nodes.htmlnode import *
 
 
 class TestHTMLNode(unittest.TestCase):

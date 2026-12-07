@@ -1,4 +1,4 @@
-from utility import *
+from src.utility import *
 
 
 def text_to_textnodes(text: str) -> list[TextNode]:
