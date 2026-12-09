@@ -1,9 +1,9 @@
 
 from .mark_blocks import *
 from .block import *
-from src.nodes.htmlnode import *
-from src.nodes.textnode import *
-from src.nodes.text_textnodes import *
+from nodes.htmlnode import *
+from nodes.textnode import *
+from nodes.text_textnodes import *
 
 
 def text_to_children(text):

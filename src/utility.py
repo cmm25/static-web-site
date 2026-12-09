@@ -1,4 +1,4 @@
-from src.nodes.textnode import *
+from nodes.textnode import *
 import re
 def split_nodes_delimiter(old_nodes: list[TextNode], delimiter: str, text_type: TextType) -> list[TextNode]:
     result: list[TextNode]=[]
